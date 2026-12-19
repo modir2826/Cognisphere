@@ -1,0 +1,14 @@
+{
+  "name": "cognisphere",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One Cognisphere application combining Cognisphere and AI-Based learning intelligence.",
+  "scripts": {
+    "install:all": "node scripts/install.js",
+    "dev": "node scripts/dev.js",
+    "dev:ui": "npm --prefix apps/cognisphere-client/client run dev",
+    "dev:api": "npm --prefix services/cognisphere-api run dev",
+    "build": "npm --prefix apps/cognisphere-client/client run build",
+    "lint": "npm --prefix apps/cognisphere-client/client run lint"
+  }
+}
